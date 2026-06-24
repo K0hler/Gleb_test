@@ -251,9 +251,13 @@ h3 {
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: minmax(0, 0.72fr) minmax(0, 1fr);
-  gap: 22px;
+  gap: 12px 22px;
   align-items: start;
   margin-top: 8px;
+}
+
+.price-card .panel-label {
+  grid-column: 1 / -1;
 }
 
 .tech-card dl,
